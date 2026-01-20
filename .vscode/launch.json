@@ -1,0 +1,56 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Current File",
+            "request": "launch",
+            "mainClass": "${file}"
+        },
+        {
+            "type": "java",
+            "name": "ServiceClientApplication",
+            "request": "launch",
+            "mainClass": "com.exemple.client.ServiceClientApplication",
+            "projectName": "service-client"
+        },
+        {
+            "type": "java",
+            "name": "ServiceCommandeApplication",
+            "request": "launch",
+            "mainClass": "com.exemple.commande.ServiceCommandeApplication",
+            "projectName": "service-commande"
+        },
+        {
+            "type": "java",
+            "name": "ServiceConfigApplication",
+            "request": "launch",
+            "mainClass": "com.example.config.ServiceConfigApplication",
+            "projectName": "service-config"
+        },
+        {
+            "type": "java",
+            "name": "ServiceGatewayApplication",
+            "request": "launch",
+            "mainClass": "com.example.gateway.ServiceGatewayApplication",
+            "projectName": "service-gateway"
+        },
+        {
+            "type": "java",
+            "name": "ServiceProduitApplication",
+            "request": "launch",
+            "mainClass": "com.exemple.produit.ServiceProduitApplication",
+            "projectName": "service-produit"
+        },
+        {
+            "type": "java",
+            "name": "RegistryApplication",
+            "request": "launch",
+            "mainClass": "com.example.registry.RegistryApplication",
+            "projectName": "service-registry"
+        }
+    ]
+}

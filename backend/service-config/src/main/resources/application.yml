@@ -1,0 +1,28 @@
+server:
+  port: 8888
+
+spring:
+  application:
+    name: service-config
+  
+  cloud:
+    config:
+      server:
+        git:
+          uri: https://github.com/kawtar-elhamraoui/config-repo-microservices.git
+          timeout: 30 
+          default-label: main
+          search-paths: '{application}'
+          clone-on-start: true
+          force-pull: true
+          skip-ssl-validation: false
+          strict-host-key-checking: false
+
+# Désactivez Eureka pour tests
+eureka:
+  client:
+    enabled: false
+
+logging:
+  level:
+    org.springframework.cloud.config.server: DEBUG

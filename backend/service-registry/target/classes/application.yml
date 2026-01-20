@@ -1,0 +1,25 @@
+spring:
+  application:
+    name: service-registry
+  
+  # Désactivez Spring Cloud Config pour service-registry
+  cloud:
+    config:
+      enabled: false
+
+eureka:
+  client:
+    register-with-eureka: false
+    fetch-registry: false
+  server:
+    enable-self-preservation: false
+    eviction-interval-timer-in-ms: 5000
+    wait-time-in-ms-when-sync-empty: 0
+
+server:
+  port: 8761
+
+logging:
+  level:
+    com.netflix.eureka: INFO
+    org.springframework.cloud.netflix.eureka: INFO

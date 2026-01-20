@@ -1,0 +1,9 @@
+spring:
+  application:
+    name: service-commande
+  config:
+    import: optional:configserver:http://localhost:8888
+  cloud:
+    config:
+      uri: http://localhost:8888
+      fail-fast: false
